@@ -1,11 +1,15 @@
-# Easy File
+# Easy File (`v0.1.0`)
 
-A modern, high-performance Linux File Manager built with **Rust + Tauri v2 + React 19 + Tailwind CSS v4**. Designed for X11 and Wayland desktops with instant directory streaming, a Catppuccin-powered theme engine, searchable context menus, multi-layout views, and an integrated PTY terminal.
+**Website & Live Theme Preview:** [danny19862025.github.io/easy-file](https://danny19862025.github.io/easy-file/)
+
+A modern, high-performance Linux File Manager built with **Rust + Tauri v2 + React 19 + Tailwind CSS v4**. Designed for X11 and Wayland desktops with instant directory streaming, a Catppuccin-powered theme engine, searchable context menus, multi-layout views, network shares (SMB/SFTP/FTP/WebDAV), cloud backup auto-sync, and an integrated PTY terminal.
 
 ---
 
 ## Features
 
+- **Network Connections (SMB / SFTP / FTP / WebDAV):** Mount and browse remote servers directly from the sidebar with saved connection profiles and GVFS integration.
+- **Google Drive & Dropbox Cloud Backup Auto-Sync:** Configure local-to-cloud backup sync profiles with automatic scheduled syncing and live sync status.
 - **Instant Fuzzy Search (`Ctrl+F` / `/`):** Non-blocking parallel indexing (`jwalk`) with highlighted matched substrings, parent path display, and millisecond latency readout.
 - **High-Speed Async Directory Streaming:** Batched `tokio::fs` reads over Tauri v2 `Channel` with instant cancellation when switching directories rapidly.
 - **Real-Time `inotify` Watching:** Debounced filesystem change events keep open panes in sync automatically.
