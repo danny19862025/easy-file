@@ -79,3 +79,5 @@
 79 | Ubuntu / Debian prerequisites + user-local install
 80 | Fedora prerequisites + user-local install
 81 | Copied!
+= | Gentoo
+83 | Gentoo prerequisites + user-local install

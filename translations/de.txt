@@ -65,3 +65,4 @@
 79 | Voraussetzungen für Ubuntu / Debian + Installation für den eigenen Benutzer
 80 | Voraussetzungen für Fedora + Installation für den eigenen Benutzer
 81 | Kopiert!
+83 | Voraussetzungen für Gentoo + Installation für den eigenen Benutzer

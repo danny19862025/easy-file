@@ -48,6 +48,11 @@ sudo dnf install -y webkit2gtk4.1-devel openssl-devel curl wget file libappindic
 sudo dnf group install "C Development Tools and Libraries"
 ```
 
+#### Gentoo
+```bash
+sudo emerge --ask --noreplace net-libs/webkit-gtk:4.1 dev-libs/libayatana-appindicator gnome-base/librsvg x11-misc/xdotool dev-libs/openssl virtual/pkgconfig dev-vcs/git net-misc/curl net-misc/wget net-libs/nodejs dev-lang/rust-bin
+```
+
 ---
 
 ### 2. Clone & Build

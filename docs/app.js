@@ -37,6 +37,15 @@ npm install
 npx tauri build --no-bundle
 ./packaging/install.sh`,
     },
+    gentoo: {
+      label: tr('Gentoo prerequisites + user-local install'),
+      code: `sudo emerge --ask --noreplace net-libs/webkit-gtk:4.1 dev-libs/libayatana-appindicator gnome-base/librsvg x11-misc/xdotool dev-libs/openssl virtual/pkgconfig dev-vcs/git net-misc/curl net-misc/wget net-libs/nodejs dev-lang/rust-bin
+git clone https://github.com/danny19862025/easy-file.git
+cd easy-file
+npm install
+npx tauri build --no-bundle
+./packaging/install.sh`,
+    },
   };
 
   document.querySelectorAll('.theme-pill').forEach((btn) => {

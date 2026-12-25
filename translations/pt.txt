@@ -65,3 +65,4 @@
 79 | Pré-requisitos do Ubuntu / Debian + instalação para o seu usuário
 80 | Pré-requisitos do Fedora + instalação para o seu usuário
 81 | Copiado!
+83 | Pré-requisitos do Gentoo + instalação para o seu usuário
