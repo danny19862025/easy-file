@@ -1,0 +1,81 @@
+1 | Easy File v0.1.0 — High-Performance Rust + Tauri v2 Linux File Manager
+2 | Easy File v0.1.0 — Rust + Tauri v2 + React 19 Linux file manager with 5 view modes, split panes, 9 themes, fuzzy search, Quick Look, PTY terminal, SMB/SFTP/FTP/WebDAV network shares, and Google Drive/Dropbox auto-sync.
+3 | Easy File logo
+= | Easy File
+5 | Theme & View Demo
+6 | Features
+7 | Install
+8 | More Apps
+9 | Primary
+= | GitHub
+11 | Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 & Wayland
+12 | Linux file management,<1/> <2>built for speed & flow.</2>
+13 | Async directory streaming over Tokio, 5 multi-layout views, draggable split panes, 9 Catppuccin-powered themes, an integrated PTY terminal, <1>SMB/SFTP/FTP/WebDAV</1> network connections, and <2>Google Drive & Dropbox</2> backup auto-sync.
+14 | Install on Linux
+15 | Source on GitHub ↗
+= | SMB · SFTP · FTP · WebDAV
+17 | Google Drive & Dropbox Sync
+18 | 5 Views · Split Panes
+19 | 9 Live Themes
+20 | Built-in xterm.js PTY
+21 | Live Theme & Layout Switcher
+22 | Try all 9 themes and 5 view modes right here.
+23 | Switch palettes live to preview Easy File’s built-in theme engine and network sidebar.
+24 | Capabilities
+25 | Engineered for power Linux desktops.
+26 | New in Latest
+27 | SMB, SFTP, FTP & WebDAV Mounts
+28 | Connect and manage remote servers right from the sidebar with native GVFS integration and a clean remote mount dialog.
+29 | Google Drive & Dropbox Auto-Sync
+30 | Configure automated local-to-cloud backup sync rules for Google Drive and Dropbox with live sync tracking right inside Easy File.
+31 | Performance
+32 | Async Streaming & Fuzzy Search
+33 | Batched <1>tokio::fs</1> directory streaming over Tauri v2 Channels, debounced <2>inotify</2> watching, and parallel <3>jwalk</3> fuzzy search (<4>Ctrl+F</4> / <5>/</5>).
+34 | Workflow
+35 | 5 Views, Split Panes & Drop Shelf
+36 | Switch per pane between Grid, List, Details, Miller Columns, and Tree (<1>Ctrl+1–5</1>), drag-resize split panes (<2>Ctrl+\</2>), and park files in the Drop Zone Shelf (<3>Ctrl+B</3>).
+37 | Built-In Tools
+38 | Quick Look, Disk Usage & Terminal
+39 | Press <1>Space</1> for floating Quick Look previews, <2>Ctrl+D</2> for parallel disk usage breakdown, and <3>Ctrl+`</3> for a synced <4>xterm.js</4> + <5>portable-pty</5> shell.
+40 | Packaging
+41 | Arch PKGBUILD & User Installer
+42 | Install cleanly via native Arch <1>makepkg -si</1> or the no-root user installer (<2>./packaging/install.sh</2>) on Ubuntu, Debian, Fedora, and more.
+43 | Install Easy File
+44 | Build & install in minutes.
+45 | Pick your Linux distribution for prerequisites, then clone, build, and install.
+= | Arch Linux (PKGBUILD)
+= | Ubuntu / Debian
+= | Fedora
+49 | Arch Linux prerequisites + build & pacman install
+50 | Copy
+51 | More by Danny
+52 | Find more apps I built.
+53 | Free, open-source tools for Linux and Windows.
+54 | Related · Files
+= | Orbit File Manager
+56 | Fast .NET 10 file manager for Windows and Linux with live themes, quick preview, archives, vaults, and SMB/SFTP mounts.
+57 | Visit Website ↗
+58 | Related · Converter
+= | FileWheel
+60 | Native Rust + GTK 4 radial drag-and-drop file converter for images, audio, video, docs, and archives.
+61 | Related · Launcher
+= | Spotlight
+63 | Fast Rust + GTK 4 Linux launcher for apps, files, clipboard vault, WASM workflows, and local AI.
+64 | Music
+= | Pulse
+66 | Standalone desktop music player for YouTube Music (API & Web), Spotify, Apple Music, and SoundCloud with live 10-band EQ.
+= | Arch Linux
+= | ArchEasy
+69 | Rust + GTK 4 software browser and system manager for Pacman, AUR, Flatpak, GitHub builds, and backups.
+70 | Terminal
+= | Fastfetch Studio
+72 | One-click Fastfetch config studio with live PTY preview, 5 top community packs, custom PNG/SVG logo upload & resize, and backups.
+73 | Notch
+= | Easy Notch
+75 | Dynamic Island-style desktop notch for Windows and Linux with themes, transparency, clock, weather, media, and mixer.
+76 | Easy File v0.1.0 · MIT License
+77 | GitHub Repo
+78 | All Projects
+79 | Ubuntu / Debian prerequisites + user-local install
+80 | Fedora prerequisites + user-local install
+81 | Copied!

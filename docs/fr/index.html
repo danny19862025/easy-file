@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Easy File v0.1.0 — Gestionnaire de fichiers rapide pour Linux en Rust et Tauri v2</title>
+  <meta
+    name="description"
+    content="Easy File v0.1.0 — Gestionnaire de fichiers Linux en Rust + Tauri v2 + React 19 : 5 vues, panneaux divisés, 9 thèmes, recherche approximative, Quick Look, terminal PTY, partages réseau SMB/SFTP/FTP/WebDAV et synchronisation automatique avec Google Drive et Dropbox."
+  />
+  <meta name="theme-color" content="#11111b" />
+  <link rel="icon" type="image/svg+xml" href="../assets/easy-file.svg" />
+  <link rel="canonical" href="https://danny19862025.github.io/easy-file/fr/">
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="en" href="https://danny19862025.github.io/easy-file/">
+  <link rel="alternate" hreflang="fa" href="https://danny19862025.github.io/easy-file/fa/">
+  <link rel="alternate" hreflang="es" href="https://danny19862025.github.io/easy-file/es/">
+  <link rel="alternate" hreflang="fr" href="https://danny19862025.github.io/easy-file/fr/">
+  <link rel="alternate" hreflang="de" href="https://danny19862025.github.io/easy-file/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://danny19862025.github.io/easy-file/pt/">
+  <link rel="alternate" hreflang="ar" href="https://danny19862025.github.io/easy-file/ar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://danny19862025.github.io/easy-file/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://danny19862025.github.io/easy-file/">
+  <!-- /hreflang -->
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../lang.css" />
+</head>
+<body data-theme="mocha">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="../assets/easy-file.svg" alt="Logo d’Easy File" width="32" height="32" />
+        <span>Easy File</span>
+        <span class="version-pill">v0.1.0</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#preview">Démo des thèmes et vues</a>
+        <a href="#features">Fonctions</a>
+        <a href="#install">Installer</a>
+        <a href="#more-apps">Autres applis</a>
+      </nav>
+      <div class="nav-actions">
+        <!-- languages --><details class="lang" translate="no"><summary aria-label="Language: Français"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17"/></svg><span class="lang-name">Français</span></summary><ul><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fr/" lang="fr" hreflang="fr" aria-current="true">Français</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li></ul></details><!-- /languages -->
+        <a class="btn btn-glass btn-sm" href="https://github.com/danny19862025/easy-file" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-primary btn-sm" href="#install">Installer</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-kicker">
+          Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 et Wayland
+        </div>
+        <h1 class="hero-title">
+          La gestion de fichiers sous Linux,<br /> <span class="gradient-text">rapide et fluide.</span>
+        </h1>
+        <p class="hero-sub">
+          Lecture asynchrone des dossiers avec Tokio, 5 vues, panneaux divisés redimensionnables, 9 thèmes basés sur Catppuccin, terminal PTY intégré, connexions réseau <strong>SMB/SFTP/FTP/WebDAV</strong> et sauvegarde synchronisée automatiquement vers <strong>Google Drive et Dropbox</strong>.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#install">Installer sous Linux</a>
+          <a class="btn btn-glass btn-lg" href="https://github.com/danny19862025/easy-file" target="_blank" rel="noopener noreferrer">Code source sur GitHub ↗</a>
+        </div>
+        <div class="chips">
+          <span class="chip accent">SMB · SFTP · FTP · WebDAV</span>
+          <span class="chip accent">Synchro Google Drive et Dropbox</span>
+          <span class="chip">5 vues · Panneaux divisés</span>
+          <span class="chip">9 thèmes en direct</span>
+          <span class="chip">Terminal PTY xterm.js intégré</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Theme & Layout Preview -->
+    <section class="section" id="preview">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Thèmes et dispositions en direct</span>
+          <h2>Essayez ici les 9 thèmes et les 5 vues.</h2>
+          <p>Changez de palette en direct pour découvrir le moteur de thèmes et la barre latérale réseau d’Easy File.</p>
+        </div>
+
+        <div class="theme-bar" id="theme-bar" translate="no" role="radiogroup" aria-label="Choose Easy File theme">
+          <button class="theme-pill active" type="button" data-theme="mocha">Catppuccin Mocha</button>
+          <button class="theme-pill" type="button" data-theme="tokyo">Tokyo Night</button>
+          <button class="theme-pill" type="button" data-theme="nord">Nord</button>
+          <button class="theme-pill" type="button" data-theme="dracula">Dracula</button>
+          <button class="theme-pill" type="button" data-theme="rose">Rosé Pine</button>
+          <button class="theme-pill" type="button" data-theme="midnight">Midnight</button>
+          <button class="theme-pill" type="button" data-theme="graphite">Graphite</button>
+          <button class="theme-pill" type="button" data-theme="noir">Noir</button>
+          <button class="theme-pill" type="button" data-theme="light">Light</button>
+        </div>
+
+        <div class="app-window" translate="no">
+          <div class="win-bar">
+            <div class="win-dots"><span></span><span></span><span></span></div>
+            <div class="win-path">/home/danny/Projects &middot; <span id="view-label">Grid View (Ctrl+1)</span></div>
+            <div class="view-tabs" id="view-tabs">
+              <button class="view-btn active" type="button" data-view="grid">Grid</button>
+              <button class="view-btn" type="button" data-view="list">List</button>
+              <button class="view-btn" type="button" data-view="details">Details</button>
+              <button class="view-btn" type="button" data-view="columns">Miller</button>
+              <button class="view-btn" type="button" data-view="tree">Tree</button>
+            </div>
+          </div>
+
+          <div class="win-body">
+            <aside class="win-sidebar">
+              <div class="sb-section">Places</div>
+              <div class="sb-item active">Home</div>
+              <div class="sb-item">Projects</div>
+              <div class="sb-item">Downloads</div>
+              <div class="sb-section">Network &amp; Cloud</div>
+              <div class="sb-item tag-net">smb://nas/media</div>
+              <div class="sb-item tag-net">sftp://homelab</div>
+              <div class="sb-item tag-sync">Google Drive (Auto-Sync)</div>
+              <div class="sb-item tag-sync">Dropbox Backup</div>
+            </aside>
+            <div class="win-main" id="win-main" data-view="grid">
+              <div class="file-tile"><span class="ft-icon dir">DIR</span><strong>easy-file</strong><span class="ft-meta">42 items &middot; Rust</span></div>
+              <div class="file-tile"><span class="ft-icon dir">DIR</span><strong>orbit-file-manager</strong><span class="ft-meta">86 items &middot; .NET 10</span></div>
+              <div class="file-tile"><span class="ft-icon code">RS</span><strong>cloud_sync.rs</strong><span class="ft-meta">11.4 KB &middot; Today</span></div>
+              <div class="file-tile"><span class="ft-icon code">RS</span><strong>network.rs</strong><span class="ft-meta">7.8 KB &middot; Today</span></div>
+              <div class="file-tile"><span class="ft-icon img">SVG</span><strong>easy-file.svg</strong><span class="ft-meta">1.1 KB &middot; Icon</span></div>
+              <div class="file-tile"><span class="ft-icon pkg">PKG</span><strong>PKGBUILD</strong><span class="ft-meta">1.6 KB &middot; Arch</span></div>
+            </div>
+          </div>
+
+          <div class="win-status">
+            <span>6 items &middot; inotify live watch active &middot; Ctrl+F Fuzzy Search</span>
+            <span>Ctrl+` PTY Terminal &middot; Ctrl+\ Split Pane &middot; Space Quick Look</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="section section-border" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Capacités</span>
+          <h2>Conçu pour les utilisateurs exigeants de Linux.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <span class="card-tag">Nouveau dans la dernière version</span>
+            <h3>Montages SMB, SFTP, FTP et WebDAV</h3>
+            <p>
+              Connectez et gérez vos serveurs distants depuis la barre latérale, avec l’intégration native de GVFS et une fenêtre de montage épurée.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Nouveau dans la dernière version</span>
+            <h3>Synchronisation automatique Google Drive et Dropbox</h3>
+            <p>
+              Définissez des règles de sauvegarde automatique vers Google Drive et Dropbox, et suivez la synchronisation en direct dans Easy File.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Performances</span>
+            <h3>Lecture asynchrone et recherche approximative</h3>
+            <p>
+              Lecture des dossiers par lots avec <code>tokio::fs</code> via Tauri v2 Channels, surveillance <code>inotify</code> sans événements en double et recherche approximative parallèle avec <code>jwalk</code> (<code>Ctrl+F</code> / <code>/</code>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Utilisation</span>
+            <h3>5 vues, panneaux divisés et étagère de dépôt</h3>
+            <p>
+              Dans chaque panneau, passez de la grille à la liste, aux détails, aux colonnes Miller ou à l’arborescence (<code>Ctrl+1–5</code>), redimensionnez les panneaux à la souris (<code>Ctrl+\</code>) et gardez des fichiers de côté dans Drop Zone Shelf (<code>Ctrl+B</code>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Outils intégrés</span>
+            <h3>Quick Look, espace disque et terminal</h3>
+            <p>
+              Appuyez sur <code>Space</code> pour l’aperçu flottant Quick Look, sur <code>Ctrl+D</code> pour l’analyse parallèle de l’espace disque et sur <code>Ctrl+`</code> pour un terminal synchronisé <code>xterm.js</code> + <code>portable-pty</code>.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Paquets</span>
+            <h3>PKGBUILD pour Arch et installateur utilisateur</h3>
+            <p>
+              Installez proprement avec <code>makepkg -si</code> sur Arch, ou avec l’installateur sans root (<code>./packaging/install.sh</code>) sur Ubuntu, Debian, Fedora et d’autres.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Section -->
+    <section class="section section-border" id="install">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Installer Easy File</span>
+          <h2>Compilez et installez en quelques minutes.</h2>
+          <p>Choisissez votre distribution pour voir les prérequis, puis clonez, compilez et installez.</p>
+        </div>
+
+        <div class="install-shell">
+          <div class="distro-tabs" id="distro-tabs">
+            <button class="distro-tab active" type="button" data-distro="arch">Arch Linux (PKGBUILD)</button>
+            <button class="distro-tab" type="button" data-distro="ubuntu">Ubuntu / Debian</button>
+            <button class="distro-tab" type="button" data-distro="fedora">Fedora</button>
+          </div>
+
+          <div class="code-box">
+            <div class="code-top">
+              <span id="distro-label">Prérequis Arch Linux + compilation et installation avec pacman</span>
+              <button class="copy-btn" id="install-copy-btn" type="button">Copier</button>
+            </div>
+            <pre><code id="install-code">sudo pacman -S --needed webkit2gtk-4.1 base-devel curl wget file openssl appmenu-gtk-module libappindicator-gtk3 librsvg nodejs npm rustup
+git clone https://github.com/danny19862025/easy-file.git
+cd easy-file
+npm install
+npx tauri build --no-bundle
+cd packaging/arch &amp;&amp; makepkg -si</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More Apps -->
+    <section class="section section-border" id="more-apps">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Aussi par Danny</span>
+          <h2>Mes autres applications.</h2>
+          <p>Des outils gratuits et open source pour Linux et Windows.</p>
+        </div>
+        <div class="more-grid">
+          <a class="more-card" href="https://danny19862025.github.io/orbit-file-manager/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Similaire · Fichiers</span>
+            <h3>Orbit File Manager</h3>
+            <p>Gestionnaire de fichiers rapide en .NET 10 pour Windows et Linux : thèmes en direct, aperçu rapide, archives, coffres-forts et montages SMB/SFTP.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/FileWheel/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Similaire · Convertisseur</span>
+            <h3>FileWheel</h3>
+            <p>Convertisseur de fichiers natif en Rust + GTK 4 avec roue de glisser-déposer, pour images, audio, vidéo, documents et archives.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/spotlight/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Similaire · Lanceur</span>
+            <h3>Spotlight</h3>
+            <p>Lanceur Linux rapide en Rust + GTK 4 : applications, fichiers, historique du presse-papiers, workflows WASM et IA locale.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/Pulse/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Musique</span>
+            <h3>Pulse</h3>
+            <p>Lecteur de musique de bureau pour YouTube Music (API et web), Spotify, Apple Music et SoundCloud, avec égaliseur 10 bandes en direct.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/ArchEasy/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Arch Linux</span>
+            <h3>ArchEasy</h3>
+            <p>Explorateur de logiciels et gestionnaire système en Rust + GTK 4 pour Pacman, AUR, Flatpak, les builds GitHub et les sauvegardes.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/fastfetch-studio/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Terminal</span>
+            <h3>Fastfetch Studio</h3>
+            <p>Configurez Fastfetch en un clic : aperçu PTY en direct, 5 collections populaires de la communauté, logo PNG/SVG personnalisé et redimensionnable, sauvegardes.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+          <a class="more-card" href="https://danny19862025.github.io/easy-notch/" target="_blank" rel="noopener noreferrer">
+            <span class="more-badge">Encoche</span>
+            <h3>Easy Notch</h3>
+            <p>Une encoche de bureau façon Dynamic Island pour Windows et Linux : thèmes, transparence, horloge, météo, médias et mixeur.</p>
+            <span class="more-link">Voir le site ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Easy File v0.1.0 · Licence MIT</span>
+      <div class="footer-links">
+        <a href="https://github.com/danny19862025/easy-file" target="_blank" rel="noopener noreferrer">Dépôt GitHub</a>
+        <a href="https://github.com/danny19862025" target="_blank" rel="noopener noreferrer">Tous les projets</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/json" id="js-text">{
+ "Arch Linux prerequisites + build & pacman install": "Prérequis Arch Linux + compilation et installation avec pacman",
+ "Ubuntu / Debian prerequisites + user-local install": "Prérequis Ubuntu / Debian + installation pour l’utilisateur",
+ "Fedora prerequisites + user-local install": "Prérequis Fedora + installation pour l’utilisateur",
+ "Copied!": "Copié !",
+ "Copy": "Copier"
+}</script>
+  <script src="../i18n.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

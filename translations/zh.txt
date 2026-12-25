@@ -1,0 +1,67 @@
+1 | Easy File v0.1.0 — 基于 Rust 和 Tauri v2 的高性能 Linux 文件管理器
+2 | Easy File v0.1.0 — 基于 Rust + Tauri v2 + React 19 的 Linux 文件管理器：5 种视图、分栏窗格、9 款主题、模糊搜索、Quick Look、PTY 终端、SMB/SFTP/FTP/WebDAV 网络共享，以及 Google Drive/Dropbox 自动同步。
+3 | Easy File 标志
+5 | 主题与视图演示
+6 | 功能
+7 | 安装
+8 | 更多应用
+9 | 主导航
+11 | Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 和 Wayland
+12 | Linux 文件管理，<1/> <2>快速而流畅。</2>
+13 | 通过 Tokio 异步读取目录，提供 5 种视图、可拖动的分栏窗格、9 款基于 Catppuccin 的主题、内置 PTY 终端、<1>SMB/SFTP/FTP/WebDAV</1> 网络连接，以及 <2>Google Drive 和 Dropbox</2> 自动同步备份。
+14 | 在 Linux 上安装
+15 | GitHub 源代码 ↗
+17 | Google Drive 和 Dropbox 同步
+18 | 5 种视图 · 分栏窗格
+19 | 9 款实时主题
+20 | 内置 xterm.js PTY
+21 | 实时切换主题与布局
+22 | 就在这里试试全部 9 款主题和 5 种视图。
+23 | 实时切换配色，预览 Easy File 内置的主题引擎和网络侧边栏。
+24 | 能力
+25 | 为 Linux 桌面高级用户打造。
+26 | 最新版新增
+27 | 挂载 SMB、SFTP、FTP 和 WebDAV
+28 | 借助原生 GVFS 集成和简洁的挂载对话框，直接在侧边栏连接和管理远程服务器。
+29 | Google Drive 和 Dropbox 自动同步
+30 | 为 Google Drive 和 Dropbox 设置从本地到云端的自动备份规则，并在 Easy File 中实时查看同步进度。
+31 | 性能
+32 | 异步读取与模糊搜索
+33 | 使用 <1>tokio::fs</1> 经 Tauri v2 Channels 分批读取目录，<2>inotify</2> 监听自动去抖，并用 <3>jwalk</3> 并行模糊搜索（<4>Ctrl+F</4> / <5>/</5>）。
+34 | 工作流程
+35 | 5 种视图、分栏窗格与暂存架
+36 | 每个窗格都可在网格、列表、详细信息、米勒列和树形视图间切换（<1>Ctrl+1–5</1>），拖动调整分栏大小（<2>Ctrl+\</2>），并把文件暂存在 Drop Zone Shelf 中（<3>Ctrl+B</3>）。
+37 | 内置工具
+38 | Quick Look、磁盘用量与终端
+39 | 按 <1>Space</1> 打开悬浮的 Quick Look 预览，按 <2>Ctrl+D</2> 并行分析磁盘用量，按 <3>Ctrl+`</3> 打开同步的 <4>xterm.js</4> + <5>portable-pty</5> 终端。
+40 | 打包
+41 | Arch PKGBUILD 与用户安装脚本
+42 | 在 Arch 上用 <1>makepkg -si</1> 干净安装，或在 Ubuntu、Debian、Fedora 等发行版上使用无需 root 的安装脚本（<2>./packaging/install.sh</2>）。
+43 | 安装 Easy File
+44 | 几分钟内完成构建和安装。
+45 | 选择你的 Linux 发行版查看所需依赖，然后克隆、构建并安装。
+49 | Arch Linux 依赖 + 构建并用 pacman 安装
+50 | 复制
+51 | Danny 的更多作品
+52 | 看看我做的其他应用。
+53 | 适用于 Linux 和 Windows 的免费开源工具。
+54 | 相关 · 文件
+56 | 基于 .NET 10 的快速文件管理器，支持 Windows 和 Linux，提供实时主题、快速预览、压缩包、保险库和 SMB/SFTP 挂载。
+57 | 访问网站 ↗
+58 | 相关 · 转换器
+60 | 基于 Rust + GTK 4 的原生文件转换器，用拖放转盘处理图片、音频、视频、文档和压缩包。
+61 | 相关 · 启动器
+63 | 基于 Rust + GTK 4 的快速 Linux 启动器，可打开应用和文件，支持剪贴板历史、WASM 工作流和本地 AI。
+64 | 音乐
+66 | 独立的桌面音乐播放器，支持 YouTube Music（API 和网页）、Spotify、Apple Music 和 SoundCloud，并带 10 段实时均衡器。
+69 | 基于 Rust + GTK 4 的软件浏览器和系统管理器，支持 Pacman、AUR、Flatpak、GitHub 构建和备份。
+70 | 终端
+72 | 一键配置 Fastfetch：实时 PTY 预览、5 个热门社区合集、自定义 PNG/SVG 标志上传与缩放，以及备份。
+73 | 刘海
+75 | 适用于 Windows 和 Linux 的灵动岛风格桌面刘海，提供主题、透明度、时钟、天气、媒体控制和混音器。
+76 | Easy File v0.1.0 · MIT 许可证
+77 | GitHub 仓库
+78 | 所有项目
+79 | Ubuntu / Debian 依赖 + 安装到当前用户
+80 | Fedora 依赖 + 安装到当前用户
+81 | 已复制！

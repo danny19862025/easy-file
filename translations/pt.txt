@@ -1,0 +1,67 @@
+1 | Easy File v0.1.0 — Gerenciador de arquivos rápido para Linux com Rust e Tauri v2
+2 | Easy File v0.1.0 — Gerenciador de arquivos para Linux com Rust + Tauri v2 + React 19: 5 modos de visualização, painéis divididos, 9 temas, busca aproximada, Quick Look, terminal PTY, compartilhamentos SMB/SFTP/FTP/WebDAV e sincronização automática com Google Drive e Dropbox.
+3 | Logo do Easy File
+5 | Demo de temas e visualizações
+6 | Recursos
+7 | Instalar
+8 | Mais apps
+9 | Navegação principal
+11 | Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 e Wayland
+12 | Gerenciamento de arquivos no Linux,<1/> <2>rápido e fluido.</2>
+13 | Leitura assíncrona de pastas com Tokio, 5 visualizações, painéis divididos ajustáveis, 9 temas baseados no Catppuccin, terminal PTY integrado, conexões de rede <1>SMB/SFTP/FTP/WebDAV</1> e backup com sincronização automática no <2>Google Drive e Dropbox</2>.
+14 | Instalar no Linux
+15 | Código no GitHub ↗
+17 | Sincronização com Google Drive e Dropbox
+18 | 5 visualizações · Painéis divididos
+19 | 9 temas ao vivo
+20 | Terminal PTY xterm.js integrado
+21 | Troca de tema e layout ao vivo
+22 | Experimente os 9 temas e as 5 visualizações aqui mesmo.
+23 | Troque de paleta ao vivo para ver o mecanismo de temas e a barra lateral de rede do Easy File.
+24 | O que ele faz
+25 | Feito para quem exige mais do desktop Linux.
+26 | Novo na última versão
+27 | Montagens SMB, SFTP, FTP e WebDAV
+28 | Conecte e gerencie servidores remotos direto na barra lateral, com integração nativa ao GVFS e uma janela de montagem simples.
+29 | Sincronização automática com Google Drive e Dropbox
+30 | Configure regras de backup automático do computador para o Google Drive e o Dropbox e acompanhe a sincronização ao vivo no Easy File.
+31 | Desempenho
+32 | Leitura assíncrona e busca aproximada
+33 | Leitura de pastas em lotes com <1>tokio::fs</1> via Tauri v2 Channels, monitoramento <2>inotify</2> sem eventos repetidos e busca aproximada em paralelo com <3>jwalk</3> (<4>Ctrl+F</4> / <5>/</5>).
+34 | Fluxo de trabalho
+35 | 5 visualizações, painéis divididos e prateleira de arquivos
+36 | Alterne em cada painel entre grade, lista, detalhes, colunas Miller e árvore (<1>Ctrl+1–5</1>), redimensione os painéis arrastando (<2>Ctrl+\</2>) e deixe arquivos à mão no Drop Zone Shelf (<3>Ctrl+B</3>).
+37 | Ferramentas integradas
+38 | Quick Look, uso do disco e terminal
+39 | Pressione <1>Space</1> para a prévia flutuante do Quick Look, <2>Ctrl+D</2> para analisar em paralelo o uso do disco e <3>Ctrl+`</3> para um shell sincronizado com <4>xterm.js</4> + <5>portable-pty</5>.
+40 | Pacotes
+41 | PKGBUILD para Arch e instalador de usuário
+42 | Instale de forma limpa com <1>makepkg -si</1> no Arch ou com o instalador sem root (<2>./packaging/install.sh</2>) no Ubuntu, Debian, Fedora e outros.
+43 | Instalar o Easy File
+44 | Compile e instale em minutos.
+45 | Escolha sua distribuição para ver os pré-requisitos; depois clone, compile e instale.
+49 | Pré-requisitos do Arch Linux + compilação e instalação com pacman
+50 | Copiar
+51 | Mais do Danny
+52 | Outros apps que eu criei.
+53 | Ferramentas gratuitas e de código aberto para Linux e Windows.
+54 | Relacionado · Arquivos
+56 | Gerenciador de arquivos rápido em .NET 10 para Windows e Linux, com temas ao vivo, prévia rápida, arquivos compactados, cofres e montagens SMB/SFTP.
+57 | Visitar o site ↗
+58 | Relacionado · Conversor
+60 | Conversor de arquivos nativo em Rust + GTK 4 com roda de arrastar e soltar, para imagens, áudio, vídeo, documentos e arquivos compactados.
+61 | Relacionado · Lançador
+63 | Lançador rápido para Linux em Rust + GTK 4: apps, arquivos, histórico da área de transferência, fluxos WASM e IA local.
+64 | Música
+66 | Player de música para desktop com YouTube Music (API e web), Spotify, Apple Music e SoundCloud, e equalizador de 10 bandas ao vivo.
+69 | Navegador de software e gerenciador do sistema em Rust + GTK 4 para Pacman, AUR, Flatpak, builds do GitHub e backups.
+70 | Terminal
+72 | Configure o Fastfetch com um clique: prévia PTY ao vivo, 5 coleções populares da comunidade, logo PNG/SVG próprio com redimensionamento e backups.
+73 | Notch
+75 | Notch para desktop no estilo Dynamic Island para Windows e Linux, com temas, transparência, relógio, clima, mídia e mixer.
+76 | Easy File v0.1.0 · Licença MIT
+77 | Repositório no GitHub
+78 | Todos os projetos
+79 | Pré-requisitos do Ubuntu / Debian + instalação para o seu usuário
+80 | Pré-requisitos do Fedora + instalação para o seu usuário
+81 | Copiado!

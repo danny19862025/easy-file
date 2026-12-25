@@ -9,7 +9,7 @@
 
   const DISTROS = {
     arch: {
-      label: 'Arch Linux prerequisites + build & pacman install',
+      label: tr('Arch Linux prerequisites + build & pacman install'),
       code: `sudo pacman -S --needed webkit2gtk-4.1 base-devel curl wget file openssl appmenu-gtk-module libappindicator-gtk3 librsvg nodejs npm rustup
 git clone https://github.com/danny19862025/easy-file.git
 cd easy-file
@@ -18,7 +18,7 @@ npx tauri build --no-bundle
 cd packaging/arch && makepkg -si`,
     },
     ubuntu: {
-      label: 'Ubuntu / Debian prerequisites + user-local install',
+      label: tr('Ubuntu / Debian prerequisites + user-local install'),
       code: `sudo apt update
 sudo apt install -y libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev nodejs npm
 git clone https://github.com/danny19862025/easy-file.git
@@ -28,7 +28,7 @@ npx tauri build --no-bundle
 ./packaging/install.sh`,
     },
     fedora: {
-      label: 'Fedora prerequisites + user-local install',
+      label: tr('Fedora prerequisites + user-local install'),
       code: `sudo dnf install -y webkit2gtk4.1-devel openssl-devel curl wget file libappindicator-gtk3-devel librsvg2-devel nodejs npm
 sudo dnf group install "C Development Tools and Libraries"
 git clone https://github.com/danny19862025/easy-file.git
@@ -73,7 +73,7 @@ npx tauri build --no-bundle
   const copyBtn = document.getElementById('install-copy-btn');
   copyBtn?.addEventListener('click', () => {
     navigator.clipboard?.writeText(DISTROS[activeDistro].code).catch(() => {});
-    copyBtn.textContent = 'Copied!';
-    setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1600);
+    copyBtn.textContent = tr('Copied!');
+    setTimeout(() => { copyBtn.textContent = tr('Copy'); }, 1600);
   });
 })();

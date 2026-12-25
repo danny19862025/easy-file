@@ -1,0 +1,67 @@
+1 | Easy File v0.1.0 — Gestionnaire de fichiers rapide pour Linux en Rust et Tauri v2
+2 | Easy File v0.1.0 — Gestionnaire de fichiers Linux en Rust + Tauri v2 + React 19 : 5 vues, panneaux divisés, 9 thèmes, recherche approximative, Quick Look, terminal PTY, partages réseau SMB/SFTP/FTP/WebDAV et synchronisation automatique avec Google Drive et Dropbox.
+3 | Logo d’Easy File
+5 | Démo des thèmes et vues
+6 | Fonctions
+7 | Installer
+8 | Autres applis
+9 | Navigation principale
+11 | Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 et Wayland
+12 | La gestion de fichiers sous Linux,<1/> <2>rapide et fluide.</2>
+13 | Lecture asynchrone des dossiers avec Tokio, 5 vues, panneaux divisés redimensionnables, 9 thèmes basés sur Catppuccin, terminal PTY intégré, connexions réseau <1>SMB/SFTP/FTP/WebDAV</1> et sauvegarde synchronisée automatiquement vers <2>Google Drive et Dropbox</2>.
+14 | Installer sous Linux
+15 | Code source sur GitHub ↗
+17 | Synchro Google Drive et Dropbox
+18 | 5 vues · Panneaux divisés
+19 | 9 thèmes en direct
+20 | Terminal PTY xterm.js intégré
+21 | Thèmes et dispositions en direct
+22 | Essayez ici les 9 thèmes et les 5 vues.
+23 | Changez de palette en direct pour découvrir le moteur de thèmes et la barre latérale réseau d’Easy File.
+24 | Capacités
+25 | Conçu pour les utilisateurs exigeants de Linux.
+26 | Nouveau dans la dernière version
+27 | Montages SMB, SFTP, FTP et WebDAV
+28 | Connectez et gérez vos serveurs distants depuis la barre latérale, avec l’intégration native de GVFS et une fenêtre de montage épurée.
+29 | Synchronisation automatique Google Drive et Dropbox
+30 | Définissez des règles de sauvegarde automatique vers Google Drive et Dropbox, et suivez la synchronisation en direct dans Easy File.
+31 | Performances
+32 | Lecture asynchrone et recherche approximative
+33 | Lecture des dossiers par lots avec <1>tokio::fs</1> via Tauri v2 Channels, surveillance <2>inotify</2> sans événements en double et recherche approximative parallèle avec <3>jwalk</3> (<4>Ctrl+F</4> / <5>/</5>).
+34 | Utilisation
+35 | 5 vues, panneaux divisés et étagère de dépôt
+36 | Dans chaque panneau, passez de la grille à la liste, aux détails, aux colonnes Miller ou à l’arborescence (<1>Ctrl+1–5</1>), redimensionnez les panneaux à la souris (<2>Ctrl+\</2>) et gardez des fichiers de côté dans Drop Zone Shelf (<3>Ctrl+B</3>).
+37 | Outils intégrés
+38 | Quick Look, espace disque et terminal
+39 | Appuyez sur <1>Space</1> pour l’aperçu flottant Quick Look, sur <2>Ctrl+D</2> pour l’analyse parallèle de l’espace disque et sur <3>Ctrl+`</3> pour un terminal synchronisé <4>xterm.js</4> + <5>portable-pty</5>.
+40 | Paquets
+41 | PKGBUILD pour Arch et installateur utilisateur
+42 | Installez proprement avec <1>makepkg -si</1> sur Arch, ou avec l’installateur sans root (<2>./packaging/install.sh</2>) sur Ubuntu, Debian, Fedora et d’autres.
+43 | Installer Easy File
+44 | Compilez et installez en quelques minutes.
+45 | Choisissez votre distribution pour voir les prérequis, puis clonez, compilez et installez.
+49 | Prérequis Arch Linux + compilation et installation avec pacman
+50 | Copier
+51 | Aussi par Danny
+52 | Mes autres applications.
+53 | Des outils gratuits et open source pour Linux et Windows.
+54 | Similaire · Fichiers
+56 | Gestionnaire de fichiers rapide en .NET 10 pour Windows et Linux : thèmes en direct, aperçu rapide, archives, coffres-forts et montages SMB/SFTP.
+57 | Voir le site ↗
+58 | Similaire · Convertisseur
+60 | Convertisseur de fichiers natif en Rust + GTK 4 avec roue de glisser-déposer, pour images, audio, vidéo, documents et archives.
+61 | Similaire · Lanceur
+63 | Lanceur Linux rapide en Rust + GTK 4 : applications, fichiers, historique du presse-papiers, workflows WASM et IA locale.
+64 | Musique
+66 | Lecteur de musique de bureau pour YouTube Music (API et web), Spotify, Apple Music et SoundCloud, avec égaliseur 10 bandes en direct.
+69 | Explorateur de logiciels et gestionnaire système en Rust + GTK 4 pour Pacman, AUR, Flatpak, les builds GitHub et les sauvegardes.
+70 | Terminal
+72 | Configurez Fastfetch en un clic : aperçu PTY en direct, 5 collections populaires de la communauté, logo PNG/SVG personnalisé et redimensionnable, sauvegardes.
+73 | Encoche
+75 | Une encoche de bureau façon Dynamic Island pour Windows et Linux : thèmes, transparence, horloge, météo, médias et mixeur.
+76 | Easy File v0.1.0 · Licence MIT
+77 | Dépôt GitHub
+78 | Tous les projets
+79 | Prérequis Ubuntu / Debian + installation pour l’utilisateur
+80 | Prérequis Fedora + installation pour l’utilisateur
+81 | Copié !

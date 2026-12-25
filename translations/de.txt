@@ -1,0 +1,67 @@
+1 | Easy File v0.1.0 — Schneller Linux-Dateimanager mit Rust und Tauri v2
+2 | Easy File v0.1.0 — Linux-Dateimanager mit Rust + Tauri v2 + React 19: 5 Ansichten, geteilte Fenster, 9 Themes, unscharfe Suche, Quick Look, PTY-Terminal, SMB/SFTP/FTP/WebDAV-Freigaben und automatischer Abgleich mit Google Drive und Dropbox.
+3 | Easy-File-Logo
+5 | Themes und Ansichten
+6 | Funktionen
+7 | Installieren
+8 | Weitere Apps
+9 | Hauptnavigation
+11 | Easy File v0.1.0 · Rust + Tauri v2 + React 19 · X11 und Wayland
+12 | Dateiverwaltung für Linux,<1/> <2>schnell und flüssig.</2>
+13 | Asynchrones Einlesen von Ordnern mit Tokio, 5 Ansichten, frei teilbare Bereiche, 9 Themes auf Catppuccin-Basis, integriertes PTY-Terminal, Netzwerkverbindungen über <1>SMB/SFTP/FTP/WebDAV</1> und automatisch synchronisierte Backups zu <2>Google Drive und Dropbox</2>.
+14 | Unter Linux installieren
+15 | Quellcode auf GitHub ↗
+17 | Abgleich mit Google Drive und Dropbox
+18 | 5 Ansichten · Geteilte Bereiche
+19 | 9 Live-Themes
+20 | Integriertes xterm.js-PTY
+21 | Themes und Layouts live wechseln
+22 | Alle 9 Themes und 5 Ansichten direkt hier ausprobieren.
+23 | Wechsle die Farbpalette live und sieh dir die Theme-Engine und die Netzwerk-Seitenleiste von Easy File an.
+24 | Was es kann
+25 | Gebaut für anspruchsvolle Linux-Desktops.
+26 | Neu in der aktuellen Version
+27 | SMB, SFTP, FTP und WebDAV einbinden
+28 | Verbinde und verwalte entfernte Server direkt in der Seitenleiste, mit nativer GVFS-Anbindung und einem übersichtlichen Verbindungsdialog.
+29 | Automatischer Abgleich mit Google Drive und Dropbox
+30 | Lege Regeln für automatische Backups zu Google Drive und Dropbox fest und verfolge den Abgleich live in Easy File.
+31 | Leistung
+32 | Asynchrones Einlesen und unscharfe Suche
+33 | Ordner werden mit <1>tokio::fs</1> stapelweise über Tauri v2 Channels eingelesen, <2>inotify</2> meldet Änderungen ohne Doppelereignisse, und <3>jwalk</3> sucht parallel und unscharf (<4>Ctrl+F</4> / <5>/</5>).
+34 | Arbeitsweise
+35 | 5 Ansichten, geteilte Bereiche und Ablage
+36 | Wechsle in jedem Bereich zwischen Raster, Liste, Details, Miller-Spalten und Baum (<1>Ctrl+1–5</1>), ziehe geteilte Bereiche auf die passende Größe (<2>Ctrl+\</2>) und lege Dateien im Drop Zone Shelf ab (<3>Ctrl+B</3>).
+37 | Eingebaute Werkzeuge
+38 | Quick Look, Speicherbelegung und Terminal
+39 | <1>Space</1> öffnet die schwebende Quick-Look-Vorschau, <2>Ctrl+D</2> berechnet parallel die Speicherbelegung und <3>Ctrl+`</3> startet eine synchronisierte Shell mit <4>xterm.js</4> + <5>portable-pty</5>.
+40 | Pakete
+41 | Arch-PKGBUILD und Benutzer-Installer
+42 | Saubere Installation mit <1>makepkg -si</1> unter Arch oder mit dem Installer ohne Root-Rechte (<2>./packaging/install.sh</2>) unter Ubuntu, Debian, Fedora und anderen.
+43 | Easy File installieren
+44 | In wenigen Minuten gebaut und installiert.
+45 | Wähle deine Distribution für die Voraussetzungen, dann klonen, bauen und installieren.
+49 | Voraussetzungen für Arch Linux + Build und Installation mit pacman
+50 | Kopieren
+51 | Mehr von Danny
+52 | Weitere Apps von mir.
+53 | Kostenlose Open-Source-Werkzeuge für Linux und Windows.
+54 | Verwandt · Dateien
+56 | Schneller Dateimanager mit .NET 10 für Windows und Linux: Live-Themes, Schnellvorschau, Archive, Tresore und SMB/SFTP-Freigaben.
+57 | Website ansehen ↗
+58 | Verwandt · Konverter
+60 | Nativer Dateikonverter mit Rust + GTK 4 und Drag-and-drop-Rad für Bilder, Audio, Video, Dokumente und Archive.
+61 | Verwandt · Launcher
+63 | Schneller Linux-Launcher mit Rust + GTK 4 für Apps, Dateien, Zwischenablage-Verlauf, WASM-Workflows und lokale KI.
+64 | Musik
+66 | Eigenständiger Musikplayer für YouTube Music (API und Web), Spotify, Apple Music und SoundCloud mit 10-Band-Live-Equalizer.
+69 | Softwarebrowser und Systemverwaltung mit Rust + GTK 4 für Pacman, AUR, Flatpak, GitHub-Builds und Backups.
+70 | Terminal
+72 | Fastfetch mit einem Klick einrichten: Live-PTY-Vorschau, 5 beliebte Community-Sammlungen, eigenes PNG/SVG-Logo mit Größenanpassung und Backups.
+73 | Notch
+75 | Desktop-Notch im Stil der Dynamic Island für Windows und Linux mit Themes, Transparenz, Uhr, Wetter, Medien und Mixer.
+76 | Easy File v0.1.0 · MIT-Lizenz
+77 | GitHub-Repository
+78 | Alle Projekte
+79 | Voraussetzungen für Ubuntu / Debian + Installation für den eigenen Benutzer
+80 | Voraussetzungen für Fedora + Installation für den eigenen Benutzer
+81 | Kopiert!
