@@ -31,24 +31,24 @@ A modern, high-performance Linux File Manager built with **Rust + Tauri v2 + Rea
 
 Install Node.js (v20+), Rust (`rustup`), and the Tauri Linux WebKitGTK libraries for your distribution:
 
-#### Arch Linux
+#### <img src="https://cdn.simpleicons.org/archlinux/1793D1" width="16" height="16" alt="" valign="middle" /> Arch Linux
 ```bash
 sudo pacman -S --needed webkit2gtk-4.1 base-devel curl wget file openssl appmenu-gtk-module libappindicator-gtk3 librsvg nodejs npm rustup
 ```
 
-#### Ubuntu / Debian
+#### <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="16" height="16" alt="" valign="middle" /> Ubuntu / Debian
 ```bash
 sudo apt update
 sudo apt install -y libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev nodejs npm
 ```
 
-#### Fedora
+#### <img src="https://cdn.simpleicons.org/fedora/51A2DA" width="16" height="16" alt="" valign="middle" /> Fedora
 ```bash
 sudo dnf install -y webkit2gtk4.1-devel openssl-devel curl wget file libappindicator-gtk3-devel librsvg2-devel nodejs npm
 sudo dnf group install "C Development Tools and Libraries"
 ```
 
-#### Gentoo
+#### <img src="https://cdn.simpleicons.org/gentoo/9F92E8" width="16" height="16" alt="" valign="middle" /> Gentoo
 ```bash
 sudo emerge --ask --noreplace net-libs/webkit-gtk:4.1 dev-libs/libayatana-appindicator gnome-base/librsvg x11-misc/xdotool dev-libs/openssl virtual/pkgconfig dev-vcs/git net-misc/curl net-misc/wget net-libs/nodejs dev-lang/rust-bin
 ```
@@ -70,7 +70,7 @@ This compiles the optimized standalone release binary with all frontend assets e
 
 ### 3. Install as a Desktop Application
 
-#### Option A: Arch Linux Native Package (`pacman`) — Recommended on Arch
+#### Option A: <img src="https://cdn.simpleicons.org/archlinux/1793D1" width="16" height="16" alt="" valign="middle" /> Arch Linux Native Package (`pacman`) — Recommended on Arch
 ```bash
 cd packaging/arch
 makepkg -si
